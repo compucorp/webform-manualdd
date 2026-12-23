@@ -1,7 +1,7 @@
 name = Webform-ManualDD
 core = 7.x
 
-version = "7.x-7.4"
+version = "7.x-7.4-patch.1"
 package = MembershipExtras
 project = "custom"
 
